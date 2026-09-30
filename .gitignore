@@ -1,0 +1,30 @@
+# ===== 系统 =====
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ===== Dart / Flutter =====
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# ===== 误打包的压缩包 / 自检截图 =====
+*.tar
+_shots/
+
+# ===== 编辑器 / 日志 =====
+.idea/
+.vscode/
+*.swp
+*.log

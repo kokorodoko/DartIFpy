@@ -1,0 +1,15 @@
+# 默认按文本处理，仓库内统一 LF 换行
+* text=auto eol=lf
+
+# 二进制文件：禁止换行转换与文本合并
+*.docx binary
+*.doc binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.tar binary
