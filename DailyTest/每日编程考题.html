@@ -435,7 +435,7 @@ footer.foot{text-align:center;color:var(--ink-2);font-size:12px;margin-top:30px;
   </div>
 
   <footer class="foot">
-    coverage: Python C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11 · Dart D1 · built: 2026-09-26
+    coverage: Python 01,02,03,04,05,06,07,08,09,10,11 · Dart 12,13,14,15,16,17,18,19,20,21,22 · built: 2026-10-01
     · <button type="button" class="help-link" id="btn-help">帮助 / 使用说明</button>
   </footer>
 </section>
@@ -505,7 +505,7 @@ footer.foot{text-align:center;color:var(--ink-2);font-size:12px;margin-top:30px;
 
 <script>
 /* ============== coverage & generator library (injected at build) ============== */
-const COVERAGE = {"python": {"C1": true, "C2": true, "C3": true, "C4": true, "C5": true, "C6": true, "C7": true, "C8": true, "C9": true, "C10": true, "C11": true, "E1": false, "E2": false, "E3": false, "E4": false, "E5": false, "E6": false}, "dart": {"D1": true, "D2": false, "D3": false, "D4": false, "D5": false, "D6": false}, "flutter": {"F1": false, "F2": false, "F3": false, "F4": false, "F5": false, "F6": false}};
+const COVERAGE = {"python": {"01": true, "02": true, "03": true, "04": true, "05": true, "06": true, "07": true, "08": true, "09": true, "10": true, "11": true}, "dart": {"12": true, "13": true, "14": true, "15": true, "16": true, "17": true, "18": true, "19": true, "20": true, "21": true, "22": true}};
 /* ============================================================
  * daily-coding-quiz · question generator library
  * 每个生成器产出一道题；随机参数由可播种 PRNG 驱动，
@@ -586,11 +586,11 @@ function multi(stem, options, correctIdxs, explain) {
 }
 
 /* ============================================================
- * PYTHON · C1 变量 / 类型 / 输入输出
+ * PYTHON · 01 变量 / 类型 / 输入输出
  * ============================================================ */
-const G_PY_C1 = [
+const G_PY_01 = [
   {
-    id: "py-c1-type", lesson: "C1", topic: "变量与类型", lang: "python",
+    id: "py-c1-type", lesson: "01", topic: "变量与类型", lang: "python",
     gen: function (r) {
       const pool = [
         { v: "3.14", t: "<class 'float'>" },
@@ -612,7 +612,7 @@ const G_PY_C1 = [
     }
   },
   {
-    id: "py-c1-input-type", lesson: "C1", topic: "输入输出", lang: "python",
+    id: "py-c1-input-type", lesson: "01", topic: "输入输出", lang: "python",
     gen: function (r) {
       const n = r.int(2, 9);
       return mcq(r,
@@ -624,7 +624,7 @@ const G_PY_C1 = [
     }
   },
   {
-    id: "py-c1-assign", lesson: "C1", topic: "变量与类型", lang: "python",
+    id: "py-c1-assign", lesson: "01", topic: "变量与类型", lang: "python",
     gen: function (r) {
       const x = r.int(5, 20), d = r.int(2, 9);
       return mcq(r,
@@ -635,7 +635,7 @@ const G_PY_C1 = [
     }
   },
   {
-    id: "py-c1-str-int", lesson: "C1", topic: "变量与类型", lang: "python",
+    id: "py-c1-str-int", lesson: "01", topic: "变量与类型", lang: "python",
     gen: function (r) {
       const age = r.int(10, 60);
       return mcq(r,
@@ -647,7 +647,7 @@ const G_PY_C1 = [
     }
   },
   {
-    id: "py-c1-int-convert", lesson: "C1", topic: "变量与类型", lang: "python",
+    id: "py-c1-int-convert", lesson: "01", topic: "变量与类型", lang: "python",
     gen: function (r) {
       const n = r.int(11, 39) * 1, s = String(n), add = r.int(2, 9);
       return mcq(r,
@@ -660,11 +660,11 @@ const G_PY_C1 = [
 ];
 
 /* ============================================================
- * PYTHON · C2 运算符 / 字符串
+ * PYTHON · 02 运算符 / 字符串
  * ============================================================ */
-const G_PY_C2 = [
+const G_PY_02 = [
   {
-    id: "py-c2-arith", lesson: "C2", topic: "运算符", lang: "python",
+    id: "py-c2-arith", lesson: "02", topic: "运算符", lang: "python",
     gen: function (r) {
       const a = r.int(7, 19), b = r.int(2, 5);
       const cases = [
@@ -681,7 +681,7 @@ const G_PY_C2 = [
     }
   },
   {
-    id: "py-c2-bool", lesson: "C2", topic: "运算符", lang: "python",
+    id: "py-c2-bool", lesson: "02", topic: "运算符", lang: "python",
     gen: function (r) {
       const cases = [
         { code: ["print(True and False)"], r: "False" },
@@ -697,7 +697,7 @@ const G_PY_C2 = [
     }
   },
   {
-    id: "py-c2-string-ops", lesson: "C2", topic: "字符串", lang: "python",
+    id: "py-c2-string-ops", lesson: "02", topic: "字符串", lang: "python",
     gen: function (r) {
       const words = ["python", "dart", "milk", "code"];
       const w = r.pick(words);
@@ -713,7 +713,7 @@ const G_PY_C2 = [
     }
   },
   {
-    id: "py-c2-fstring", lesson: "C2", topic: "字符串", lang: "python",
+    id: "py-c2-fstring", lesson: "02", topic: "字符串", lang: "python",
     gen: function (r) {
       const names = ["Tom", "Aruke", "Lucy", "Jack"];
       const name = r.pick(names), age = r.int(15, 40);
@@ -726,7 +726,7 @@ const G_PY_C2 = [
     }
   },
   {
-    id: "py-c2-methods", lesson: "C2", topic: "字符串", lang: "python",
+    id: "py-c2-methods", lesson: "02", topic: "字符串", lang: "python",
     gen: function (r) {
       const cases = [
         { code: ["print('a,b,c'.split(','))"], r: "['a', 'b', 'c']" },
@@ -742,7 +742,7 @@ const G_PY_C2 = [
     }
   },
   {
-    id: "py-c2-precedence", lesson: "C2", topic: "运算符", lang: "python",
+    id: "py-c2-precedence", lesson: "02", topic: "运算符", lang: "python",
     gen: function (r) {
       const cases = [
         { code: ["print(2 + 3 * 4)"], r: "14" },
@@ -759,11 +759,11 @@ const G_PY_C2 = [
 ];
 
 /* ============================================================
- * PYTHON · C3 控制流
+ * PYTHON · 03 控制流
  * ============================================================ */
-const G_PY_C3 = [
+const G_PY_03 = [
   {
-    id: "py-c3-grade", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-grade", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       const score = r.pick([55, 62, 75, 83, 90, 97, 100, 40]);
       let g = "D";
@@ -777,7 +777,7 @@ const G_PY_C3 = [
     }
   },
   {
-    id: "py-c3-range", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-range", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       const cases = [
         { c: "list(range(1, 6))", r: "[1, 2, 3, 4, 5]" },
@@ -792,7 +792,7 @@ const G_PY_C3 = [
     }
   },
   {
-    id: "py-c3-accumulate", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-accumulate", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       const n = r.pick([5, 6, 10]);
       const sum = n * (n + 1) / 2;
@@ -805,7 +805,7 @@ const G_PY_C3 = [
     }
   },
   {
-    id: "py-c3-while", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-while", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       const limit = r.int(3, 6);
       return mcq(r,
@@ -817,7 +817,7 @@ const G_PY_C3 = [
     }
   },
   {
-    id: "py-c3-break-continue", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-break-continue", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       return mcq(r,
         "依次打印哪些数？\n" + code("python", ["for i in range(1, 7):",
@@ -829,7 +829,7 @@ const G_PY_C3 = [
     }
   },
   {
-    id: "py-c3-infinite-loop", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-infinite-loop", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       const opts = r.shuffle([
         { t: "x = 0\nwhile x < 5:\n    print(x)\n    x += 1", ok: false },
@@ -848,7 +848,7 @@ const G_PY_C3 = [
     }
   },
   {
-    id: "py-c3-assign-in-if", lesson: "C3", topic: "控制流", lang: "python",
+    id: "py-c3-assign-in-if", lesson: "03", topic: "控制流", lang: "python",
     gen: function (r) {
       return mcq(r,
         "这段代码会怎样？\n" + code("python", ["score = 100", "if score = 100:",
@@ -861,11 +861,11 @@ const G_PY_C3 = [
 ];
 
 /* ============================================================
- * PYTHON · C4 数据结构
+ * PYTHON · 04 数据结构
  * ============================================================ */
-const G_PY_C4 = [
+const G_PY_04 = [
   {
-    id: "py-c4-list-ops", lesson: "C4", topic: "列表", lang: "python",
+    id: "py-c4-list-ops", lesson: "04", topic: "列表", lang: "python",
     gen: function (r) {
       const n = r.int(5, 9);
       return mcq(r,
@@ -877,7 +877,7 @@ const G_PY_C4 = [
     }
   },
   {
-    id: "py-c4-nested-index", lesson: "C4", topic: "列表", lang: "python",
+    id: "py-c4-nested-index", lesson: "04", topic: "列表", lang: "python",
     gen: function (r) {
       const i = r.int(0, 2), j = r.int(0, 1);
       const m = [[1, 2], [3, 4], [5, 6]];
@@ -890,7 +890,7 @@ const G_PY_C4 = [
     }
   },
   {
-    id: "py-c4-dict-get", lesson: "C4", topic: "字典", lang: "python",
+    id: "py-c4-dict-get", lesson: "04", topic: "字典", lang: "python",
     gen: function (r) {
       const dflt = r.int(1, 9);
       return mcq(r,
@@ -902,7 +902,7 @@ const G_PY_C4 = [
     }
   },
   {
-    id: "py-c4-dict-keyerror", lesson: "C4", topic: "字典", lang: "python",
+    id: "py-c4-dict-keyerror", lesson: "04", topic: "字典", lang: "python",
     gen: function (r) {
       return mcq(r,
         "顾客没选糖度（字典里没有 sugar 键），结果是？\n" +
@@ -914,7 +914,7 @@ const G_PY_C4 = [
     }
   },
   {
-    id: "py-c4-set", lesson: "C4", topic: "集合", lang: "python",
+    id: "py-c4-set", lesson: "04", topic: "集合", lang: "python",
     gen: function (r) {
       const cases = [
         { code: ["print(len({1, 2, 2, 3, 3, 3}))"], r: "3" },
@@ -928,7 +928,7 @@ const G_PY_C4 = [
     }
   },
   {
-    id: "py-c4-tuple-immutable", lesson: "C4", topic: "元组", lang: "python",
+    id: "py-c4-tuple-immutable", lesson: "04", topic: "元组", lang: "python",
     gen: function (r) {
       return mcq(r,
         "这段代码会怎样？\n" + code("python", ["t = (1, 2, 3)", "t[0] = 9"]),
@@ -938,7 +938,7 @@ const G_PY_C4 = [
     }
   },
   {
-    id: "py-c4-in", lesson: "C4", topic: "数据结构", lang: "python",
+    id: "py-c4-in", lesson: "04", topic: "数据结构", lang: "python",
     gen: function (r) {
       const cases = [
         { code: ['print(3 in [1, 2, 3])'], r: "True" },
@@ -955,11 +955,11 @@ const G_PY_C4 = [
 ];
 
 /* ============================================================
- * PYTHON · C5 函数 / 作用域
+ * PYTHON · 05 函数 / 作用域
  * ============================================================ */
-const G_PY_C5 = [
+const G_PY_05 = [
   {
-    id: "py-c5-no-return", lesson: "C5", topic: "函数", lang: "python",
+    id: "py-c5-no-return", lesson: "05", topic: "函数", lang: "python",
     gen: function (r) {
       const a = r.int(10, 40), b = r.int(2, 9);
       return mcq(r,
@@ -971,7 +971,7 @@ const G_PY_C5 = [
     }
   },
   {
-    id: "py-c5-default-arg", lesson: "C5", topic: "函数", lang: "python",
+    id: "py-c5-default-arg", lesson: "05", topic: "函数", lang: "python",
     gen: function (r) {
       const names = ["Tom", "Aruke", "Mimi"];
       const name = r.pick(names);
@@ -985,7 +985,7 @@ const G_PY_C5 = [
     }
   },
   {
-    id: "py-c5-global", lesson: "C5", topic: "作用域", lang: "python",
+    id: "py-c5-global", lesson: "05", topic: "作用域", lang: "python",
     gen: function (r) {
       const times = r.int(2, 5);
       const callLines = [];
@@ -1000,7 +1000,7 @@ const G_PY_C5 = [
     }
   },
   {
-    id: "py-c5-mutable-default", lesson: "C5", topic: "函数", lang: "python",
+    id: "py-c5-mutable-default", lesson: "05", topic: "函数", lang: "python",
     gen: function (r) {
       const d1 = r.pick(["奶茶", "咖啡", "果茶"]), d2 = r.pick(["芋圆", "布丁", "珍珠"]);
       return mcq(r,
@@ -1013,7 +1013,7 @@ const G_PY_C5 = [
     }
   },
   {
-    id: "py-c5-arg-order", lesson: "C5", topic: "函数", lang: "python",
+    id: "py-c5-arg-order", lesson: "05", topic: "函数", lang: "python",
     gen: function (r) {
       return mcq(r,
         "登记后打印什么？\n" + code("python",
@@ -1027,11 +1027,11 @@ const G_PY_C5 = [
 ];
 
 /* ============================================================
- * PYTHON · C6 切片 / 推导式 / 拷贝
+ * PYTHON · 06 切片 / 推导式 / 拷贝
  * ============================================================ */
-const G_PY_C6 = [
+const G_PY_06 = [
   {
-    id: "py-c6-slice", lesson: "C6", topic: "切片", lang: "python",
+    id: "py-c6-slice", lesson: "06", topic: "切片", lang: "python",
     gen: function (r) {
       const words = {
         python: { head: "pyt", tail: "hon", rev: "nohtyp", step2: "pto" },
@@ -1052,7 +1052,7 @@ const G_PY_C6 = [
     }
   },
   {
-    id: "py-c6-list-comp", lesson: "C6", topic: "推导式", lang: "python",
+    id: "py-c6-list-comp", lesson: "06", topic: "推导式", lang: "python",
     gen: function (r) {
       const n = r.pick([5, 6, 7]);
       const res = [];
@@ -1066,7 +1066,7 @@ const G_PY_C6 = [
     }
   },
   {
-    id: "py-c6-len-comp", lesson: "C6", topic: "推导式", lang: "python",
+    id: "py-c6-len-comp", lesson: "06", topic: "推导式", lang: "python",
     gen: function (r) {
       return mcq(r,
         "打印什么？\n" + code("python",
@@ -1077,7 +1077,7 @@ const G_PY_C6 = [
     }
   },
   {
-    id: "py-c6-dict-comp", lesson: "C6", topic: "推导式", lang: "python",
+    id: "py-c6-dict-comp", lesson: "06", topic: "推导式", lang: "python",
     gen: function (r) {
       return mcq(r,
         "打印什么？\n" + code("python",
@@ -1088,7 +1088,7 @@ const G_PY_C6 = [
     }
   },
   {
-    id: "py-c6-shallow-copy", lesson: "C6", topic: "拷贝", lang: "python",
+    id: "py-c6-shallow-copy", lesson: "06", topic: "拷贝", lang: "python",
     gen: function (r) {
       return mcq(r,
         "打印的 a 是什么？\n" + code("python",
@@ -1099,7 +1099,7 @@ const G_PY_C6 = [
     }
   },
   {
-    id: "py-c6-deep-copy", lesson: "C6", topic: "拷贝", lang: "python",
+    id: "py-c6-deep-copy", lesson: "06", topic: "拷贝", lang: "python",
     gen: function (r) {
       return mcq(r,
         "打印的 a 是什么？\n" + code("python",
@@ -1113,11 +1113,11 @@ const G_PY_C6 = [
 ];
 
 /* ============================================================
- * PYTHON · C7 类与对象
+ * PYTHON · 07 类与对象
  * ============================================================ */
-const G_PY_C7 = [
+const G_PY_07 = [
   {
-    id: "py-c7-method", lesson: "C7", topic: "类与对象", lang: "python",
+    id: "py-c7-method", lesson: "07", topic: "类与对象", lang: "python",
     gen: function (r) {
       const nm = r.pick(["Rex", "Coco", "Lucky"]);
       return mcq(r,
@@ -1131,7 +1131,7 @@ const G_PY_C7 = [
     }
   },
   {
-    id: "py-c7-property", lesson: "C7", topic: "类与对象", lang: "python",
+    id: "py-c7-property", lesson: "07", topic: "类与对象", lang: "python",
     gen: function (r) {
       return mcq(r,
         "把价格设成负数会怎样？\n" + code("python",
@@ -1146,7 +1146,7 @@ const G_PY_C7 = [
     }
   },
   {
-    id: "py-c7-class-attr", lesson: "C7", topic: "类与对象", lang: "python",
+    id: "py-c7-class-attr", lesson: "07", topic: "类与对象", lang: "python",
     gen: function (r) {
       const n = r.int(2, 6);
       const lines = ["class Counter:", "    total = 0",
@@ -1163,11 +1163,11 @@ const G_PY_C7 = [
 ];
 
 /* ============================================================
- * PYTHON · C8 继承 / 多态 / 魔术方法
+ * PYTHON · 08 继承 / 多态 / 魔术方法
  * ============================================================ */
-const G_PY_C8 = [
+const G_PY_08 = [
   {
-    id: "py-c8-super", lesson: "C8", topic: "继承", lang: "python",
+    id: "py-c8-super", lesson: "08", topic: "继承", lang: "python",
     gen: function (r) {
       return mcq(r,
         "创建 VIP 后打印 name，结果是？\n" + code("python",
@@ -1180,7 +1180,7 @@ const G_PY_C8 = [
     }
   },
   {
-    id: "py-c8-polymorphism", lesson: "C8", topic: "多态", lang: "python",
+    id: "py-c8-polymorphism", lesson: "08", topic: "多态", lang: "python",
     gen: function (r) {
       return mcq(r,
         "循环依次打印什么？\n" + code("python",
@@ -1194,7 +1194,7 @@ const G_PY_C8 = [
     }
   },
   {
-    id: "py-c8-str", lesson: "C8", topic: "魔术方法", lang: "python",
+    id: "py-c8-str", lesson: "08", topic: "魔术方法", lang: "python",
     gen: function (r) {
       const nm = r.pick(["Jack", "Aruke", "Tom"]), sc = r.int(60, 100);
       return mcq(r,
@@ -1209,7 +1209,7 @@ const G_PY_C8 = [
     }
   },
   {
-    id: "py-c8-eq-correct", lesson: "C8", topic: "魔术方法", lang: "python",
+    id: "py-c8-eq-correct", lesson: "08", topic: "魔术方法", lang: "python",
     gen: function (r) {
       const opts = r.shuffle([
         { t: "def __eq__(self, o):\n    return self.name == o.name", ok: true },
@@ -1230,7 +1230,7 @@ const G_PY_C8 = [
     }
   },
   {
-    id: "py-c8-eq-string", lesson: "C8", topic: "魔术方法", lang: "python",
+    id: "py-c8-eq-string", lesson: "08", topic: "魔术方法", lang: "python",
     gen: function (r) {
       return mcq(r,
         "__eq__ 被写成返回字符串，结果是？\n" + code("python",
@@ -1245,11 +1245,11 @@ const G_PY_C8 = [
 ];
 
 /* ============================================================
- * PYTHON · C9 异常 / 文件 / JSON
+ * PYTHON · 09 异常 / 文件 / JSON
  * ============================================================ */
-const G_PY_C9 = [
+const G_PY_09 = [
   {
-    id: "py-c9-except-order", lesson: "C9", topic: "异常", lang: "python",
+    id: "py-c9-except-order", lesson: "09", topic: "异常", lang: "python",
     gen: function (r) {
       return mcq(r,
         "输入 abc 时打印什么？\n" + code("python",
@@ -1262,7 +1262,7 @@ const G_PY_C9 = [
     }
   },
   {
-    id: "py-c9-exception-type", lesson: "C9", topic: "异常", lang: "python",
+    id: "py-c9-exception-type", lesson: "09", topic: "异常", lang: "python",
     gen: function (r) {
       const cases = [
         { code: ["print(1 / 0)"], e: "ZeroDivisionError", tip: "除以零" },
@@ -1279,7 +1279,7 @@ const G_PY_C9 = [
     }
   },
   {
-    id: "py-c9-raise", lesson: "C9", topic: "异常", lang: "python",
+    id: "py-c9-raise", lesson: "09", topic: "异常", lang: "python",
     gen: function (r) {
       return mcq(r,
         "库存只有 3 却要 10 杯，结果是？\n" + code("python",
@@ -1292,7 +1292,7 @@ const G_PY_C9 = [
     }
   },
   {
-    id: "py-c9-file-mode", lesson: "C9", topic: "文件", lang: "python",
+    id: "py-c9-file-mode", lesson: "09", topic: "文件", lang: "python",
     gen: function (r) {
       return judge(
         "判断说法：用 open('a.txt', 'w') 打开一个已有内容的文件并写入，" +
@@ -1302,7 +1302,7 @@ const G_PY_C9 = [
     }
   },
   {
-    id: "py-c9-json-append", lesson: "C9", topic: "JSON", lang: "python",
+    id: "py-c9-json-append", lesson: "09", topic: "JSON", lang: "python",
     gen: function (r) {
       return mcq(r,
         "月底读取这个文件时会怎样？\n" + code("python",
@@ -1318,7 +1318,7 @@ const G_PY_C9 = [
     }
   },
   {
-    id: "py-c9-json-roundtrip", lesson: "C9", topic: "JSON", lang: "python",
+    id: "py-c9-json-roundtrip", lesson: "09", topic: "JSON", lang: "python",
     gen: function (r) {
       return mcq(r,
         "load 回来后打印什么？\n" + code("python",
@@ -1333,11 +1333,11 @@ const G_PY_C9 = [
 ];
 
 /* ============================================================
- * PYTHON · C10 生成器 / 装饰器 / 算法
+ * PYTHON · 10 生成器 / 装饰器 / 算法
  * ============================================================ */
-const G_PY_C10 = [
+const G_PY_10 = [
   {
-    id: "py-c10-yield", lesson: "C10", topic: "生成器", lang: "python",
+    id: "py-c10-yield", lesson: "10", topic: "生成器", lang: "python",
     gen: function (r) {
       const n = r.int(3, 5);
       const res = [];
@@ -1352,7 +1352,7 @@ const G_PY_C10 = [
     }
   },
   {
-    id: "py-c10-next", lesson: "C10", topic: "生成器", lang: "python",
+    id: "py-c10-next", lesson: "10", topic: "生成器", lang: "python",
     gen: function (r) {
       return mcq(r,
         "两次 next 分别打印什么？\n" + code("python",
@@ -1364,7 +1364,7 @@ const G_PY_C10 = [
     }
   },
   {
-    id: "py-c10-closure", lesson: "C10", topic: "闭包", lang: "python",
+    id: "py-c10-closure", lesson: "10", topic: "闭包", lang: "python",
     gen: function (r) {
       return mcq(r,
         "连续三次打印什么？\n" + code("python",
@@ -1378,7 +1378,7 @@ const G_PY_C10 = [
     }
   },
   {
-    id: "py-c10-decorator", lesson: "C10", topic: "装饰器", lang: "python",
+    id: "py-c10-decorator", lesson: "10", topic: "装饰器", lang: "python",
     gen: function (r) {
       return mcq(r,
         "调用 hi() 时三行的打印顺序是？\n" + code("python",
@@ -1392,7 +1392,7 @@ const G_PY_C10 = [
     }
   },
   {
-    id: "py-c10-binary-search", lesson: "C10", topic: "算法", lang: "python",
+    id: "py-c10-binary-search", lesson: "10", topic: "算法", lang: "python",
     gen: function (r) {
       return mcq(r,
         "关于二分查找，说法正确的是？",
@@ -1403,7 +1403,7 @@ const G_PY_C10 = [
     }
   },
   {
-    id: "py-c10-bubble", lesson: "C10", topic: "算法", lang: "python",
+    id: "py-c10-bubble", lesson: "10", topic: "算法", lang: "python",
     gen: function (r) {
       const arr = r.pick([[3, 1, 2], [4, 2, 1], [2, 3, 1]]);
       const sorted = arr.slice().sort(function (a, b) { return a - b; });
@@ -1419,11 +1419,96 @@ const G_PY_C10 = [
 ];
 
 /* ============================================================
- * DART · D1 变量 / 空安全 / 运算符 / 控制流 / 函数 / 集合
+ * PYTHON · 11 阶段项目：成绩管理系统
  * ============================================================ */
-const G_DART_D1 = [
+const G_PY_11 = [
   {
-    id: "dt-var-lock", lesson: "D1", topic: "Dart 变量", lang: "dart",
+    id: "py11-menu-str", lesson: "11", topic: "菜单字符串比较", lang: "python",
+    gen: function (r) {
+      const n = r.int(2, 9);
+      return mcq(r,
+        "菜单程序里，用户输入 " + n + " 后回车，打印什么？\n" +
+        code("python", [
+          "choice = input('请选择：')",
+          "if choice == " + n + ":",
+          "    print('添加学生')",
+          "elif choice == 0:",
+          "    print('退出系统')"
+        ]),
+        "什么也没打印",
+        ["添加学生", "退出系统", "报错 TypeError"],
+        "input() 拿到的永远是字符串 '" + n + "'，和整数 " + n + " 比较永远不相等，两个分支都进不去——菜单项要写成 choice == '" + n + "' 这种带引号的字符串比较，这是成绩系统菜单最容易失灵的原因。");
+    }
+  },
+  {
+    id: "py11-dict-get", lesson: "11", topic: "字典查询", lang: "python",
+    gen: function (r) {
+      const sid = r.pick(["001", "007", "023"]);
+      const got = r.int(55, 99);
+      const miss = r.pick(["999", "888"]);
+      return mcq(r,
+        "成绩字典里只有学号 " + sid + "（" + got + " 分），下面代码运行结果？\n" +
+        code("python", [
+          "s = {'" + sid + "': " + got + "}",
+          "print(s.get('" + miss + "'))",
+          "print(s['" + miss + "'])"
+        ]),
+        "先打印 None，随后抛 KeyError",
+        ["先打印 None，随后也打印 None", "直接抛 KeyError，None 也打不出", "打印 None 和 0"],
+        "dict.get(键) 查不到返回 None，程序继续走；直接 s[键] 查不到抛 KeyError 当场崩。查询学生用 get，查不到学号时程序才能友好提示而不是崩掉。");
+    }
+  },
+  {
+    id: "py11-fromdict", lesson: "11", topic: "对象与 JSON", lang: "python",
+    gen: function (r) {
+      const sid = r.pick(["007", "015", "032"]);
+      const name = r.pick(["张三", "李四", "王五"]);
+      const score = r.int(61, 99);
+      return mcq(r,
+        "从 JSON 读回的字典重建学生对象，打印什么？\n" +
+        code("python", [
+          "class Student:",
+          "    def __init__(self, sid, name, score):",
+          "        self.sid = sid",
+          "        self.name = name",
+          "        self.score = score",
+          "    @classmethod",
+          "    def from_dict(cls, d):",
+          "        return cls(d['sid'], d['name'], d['score'])",
+          "",
+          "d = {'sid': '" + sid + "', 'name': '" + name + "', 'score': " + score + "}",
+          "s = Student.from_dict(d)",
+          "print(s.score)"
+        ]),
+        String(score),
+        [sid, name, "报错：from_dict 参数没传够"],
+        "JSON 里只能存字典/列表，不能直接存对象。from_dict 是类方法，照着小票（字典）把对象重新做出来：cls(...) 调构造函数，s.score 取自 d['score']。");
+    }
+  },
+  {
+    id: "py11-dump-cn", lesson: "11", topic: "JSON 中文存档", lang: "python",
+    gen: function (r) {
+      const name = r.pick(["小明", "小红", "小刚"]);
+      return mcq(r,
+        "保存存档后打开 data.json 文件，name 那一行的值是什么？\n" +
+        code("python", [
+          "import json",
+          "with open('data.json', 'w', encoding='utf-8') as f:",
+          "    json.dump({'name': '" + name + "'}, f, ensure_ascii=False)"
+        ]),
+        name,
+        ["变成 \\uXXXX 转义序列", "报错：dump 缺少 indent 参数", "中文被丢掉，只剩空字符串"],
+        "encoding='utf-8' 让中文按 UTF-8 落盘，ensure_ascii=False 让中文原样写入而不是转成 \\uXXXX；两样都齐，存档里才能看到中文而不是乱码。");
+    }
+  }
+];
+
+/* ============================================================
+ * DART · 12 变量与输入输出
+ * ============================================================ */
+const G_DART_12 = [
+  {
+    id: "dt-var-lock", lesson: "12", topic: "Dart 变量", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "哪一行会编译失败？\n" + code("dart",
@@ -1433,8 +1518,9 @@ const G_DART_D1 = [
         "var 第一次赋值时推断出 int 并锁死类型，之后不能再放字符串——和 Python 随便换类型不同。");
     }
   },
+
   {
-    id: "dt-final-const", lesson: "D1", topic: "Dart 变量", lang: "dart",
+    id: "dt-final-const", lesson: "12", topic: "Dart 变量", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "哪一行会编译失败？",
@@ -1443,34 +1529,9 @@ const G_DART_D1 = [
         "const 是编译期常量，运行前值就必须确定；DateTime.now() 运行时才知道，只能用 final（运行时常量）。");
     }
   },
+
   {
-    id: "dt-interpolation", lesson: "D1", topic: "Dart 字符串", lang: "dart",
-    gen: function (r) {
-      const nm = r.pick(["Tom", "Aruke", "Lucy"]), age = r.int(15, 40);
-      return mcq(r,
-        "打印什么？\n" + code("dart",
-          ["String name = '" + nm + "';", "int age = " + age + ",",
-           "print('$name next year ${age + 1}');"]),
-        nm + " next year " + (age + 1),
-        [nm + " next year ${age + 1}", "$name next year " + (age + 1), "编译失败"],
-        "$变量 直接插值；表达式必须用 ${} 包起来，相当于 Python 的 f-string。");
-    }
-  },
-  {
-    id: "dt-integer-div", lesson: "D1", topic: "Dart 运算符", lang: "dart",
-    gen: function (r) {
-      const a = r.int(7, 15), b = r.int(2, 4);
-      const div = a / b;
-      const divText = Number.isInteger(div) ? div.toFixed(1) : String(div);
-      return mcq(r,
-        "print(" + a + " ~/ " + b + ") 打印什么？",
-        String(Math.floor(a / b)),
-        [divText, String(a % b), "编译失败"],
-        "Dart 里 ~/ 才是整除（对应 Python 的 //）；普通 / 永远返回 double。");
-    }
-  },
-  {
-    id: "dt-parse", lesson: "D1", topic: "Dart 类型转换", lang: "dart",
+    id: "dt-parse", lesson: "12", topic: "Dart 类型转换", lang: "dart",
     gen: function (r) {
       const useDouble = r.chance(0.5);
       if (useDouble) {
@@ -1487,64 +1548,52 @@ const G_DART_D1 = [
         "int.parse 把数字字符串转成整数（对应 Python 的 int()），转换后做加法。");
     }
   },
+
   {
-    id: "dt-nullable-declare", lesson: "D1", topic: "空安全", lang: "dart",
+    id: "dt-entry-semicolon", lesson: "12", topic: "Dart 基础", lang: "dart",
     gen: function (r) {
-      return mcq(r,
-        "哪一行会编译失败？\n" + code("dart",
-          ["String? a = null;", "int? b;", "String c = null;"]),
-        "String c = null;",
-        ["String? a = null;", "int? b;", "三行都能通过"],
-        "Dart 默认类型不允许 null；必须在类型后加 ? 显式声明「这个座位可以空」。");
+      return judge(
+        "判断说法：Dart 程序从 void main() 进入执行，且每条语句末尾必须写分号。",
+        true,
+        "说法正确。main() 是固定入口（Python 没有统一入口）；Dart 不靠换行结束语句，分号必须亲自写。");
     }
-  },
+  }
+];
+
+/* ============================================================
+ * DART · 13 运算符与字符串
+ * ============================================================ */
+const G_DART_13 = [
   {
-    id: "dt-safe-call", lesson: "D1", topic: "空安全", lang: "dart",
+    id: "dt-interpolation", lesson: "13", topic: "Dart 字符串", lang: "dart",
     gen: function (r) {
-      return mcq(r,
-        "打印什么？\n" + code("dart",
-          ["String? s = null;", "print(s?.length);"]),
-        "null",
-        ["崩溃，抛异常", "0", "空字符串"],
-        "?. 是安全呼叫：左边是 null 就整个返回 null，不继续往下走，程序不崩。");
-    }
-  },
-  {
-    id: "dt-coalesce", lesson: "D1", topic: "空安全", lang: "dart",
-    gen: function (r) {
-      const d = r.pick(["Guest", "-", "unknown"]);
+      const nm = r.pick(["Tom", "Aruke", "Lucy"]), age = r.int(15, 40);
       return mcq(r,
         "打印什么？\n" + code("dart",
-          ["String? s;", "print(s ?? '" + d + "');"]),
-        d,
-        ["null", "空字符串", "编译失败"],
-        "?? 是备胎：左边不为 null 用左边，左边为 null 才用右边的默认值。");
+          ["String name = '" + nm + "';", "int age = " + age + ",",
+           "print('$name next year ${age + 1}');"]),
+        nm + " next year " + (age + 1),
+        [nm + " next year ${age + 1}", "$name next year " + (age + 1), "编译失败"],
+        "$变量 直接插值；表达式必须用 ${} 包起来，相当于 Python 的 f-string。");
     }
   },
+
   {
-    id: "dt-if-null-assign", lesson: "D1", topic: "空安全", lang: "dart",
+    id: "dt-integer-div", lesson: "13", topic: "Dart 运算符", lang: "dart",
     gen: function (r) {
+      const a = r.int(7, 15), b = r.int(2, 4);
+      const div = a / b;
+      const divText = Number.isInteger(div) ? div.toFixed(1) : String(div);
       return mcq(r,
-        "打印什么？\n" + code("dart",
-          ["String? x;", "x ??= 'default';", "print(x);"]),
-        "default",
-        ["null", "空字符串", "编译失败"],
-        "??= 只在变量为 null 时才赋值，已经有值就不动它。");
+        "print(" + a + " ~/ " + b + ") 打印什么？",
+        String(Math.floor(a / b)),
+        [divText, String(a % b), "编译失败"],
+        "Dart 里 ~/ 才是整除（对应 Python 的 //）；普通 / 永远返回 double。");
     }
   },
+
   {
-    id: "dt-bang", lesson: "D1", topic: "空安全", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "运行结果是？\n" + code("dart",
-          ["String? s = null;", "print(s!);"]),
-        "运行时抛异常",
-        ["编译失败（过不了编译）", "打印 null", "正常打印空字符串"],
-        "! 是空断言：你向编译器担保它不是 null。能编译通过，但运行时真是 null 就当场崩溃（Null check operator used on a null value）。");
-    }
-  },
-  {
-    id: "dt-logic-keyword", lesson: "D1", topic: "Dart 运算符", lang: "dart",
+    id: "dt-logic-keyword", lesson: "13", topic: "Dart 运算符", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "这段 Dart 代码会怎样？\n" + code("dart",
@@ -1553,9 +1602,15 @@ const G_DART_D1 = [
         ["打印 yes", "运行时抛异常", "什么都不打印"],
         "Dart 属于 C 家族语法：与或非写 &&、||、!，不是 Python 的 and、or、not。");
     }
-  },
+  }
+];
+
+/* ============================================================
+ * DART · 14 控制流
+ * ============================================================ */
+const G_DART_14 = [
   {
-    id: "dt-if-bool", lesson: "D1", topic: "Dart 控制流", lang: "dart",
+    id: "dt-if-bool", lesson: "14", topic: "Dart 控制流", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "这段 Dart 代码会怎样？\n" + code("dart",
@@ -1565,8 +1620,9 @@ const G_DART_D1 = [
         "Dart 的 if 只认真正的 true/false，不像 Python 中 1 会被当成真、空字符串被当成假。");
     }
   },
+
   {
-    id: "dt-cfor", lesson: "D1", topic: "Dart 控制流", lang: "dart",
+    id: "dt-cfor", lesson: "14", topic: "Dart 控制流", lang: "dart",
     gen: function (r) {
       const n = r.int(3, 5), sum = n * (n + 1) / 2;
       return mcq(r,
@@ -1578,8 +1634,9 @@ const G_DART_D1 = [
         "C 风格 for：初始化; 条件; 每轮自增，三段都写在括号里，这是和 Python for 最大的外形差异。");
     }
   },
+
   {
-    id: "dt-for-in", lesson: "D1", topic: "Dart 控制流", lang: "dart",
+    id: "dt-for-in", lesson: "14", topic: "Dart 控制流", lang: "dart",
     gen: function (r) {
       const arr = r.pick([[10, 20, 30], [1, 2]]);
       return mcq(r,
@@ -1591,8 +1648,100 @@ const G_DART_D1 = [
         "for-in 和 Python 的 for x in list 几乎一样，直接遍历每个元素。");
     }
   },
+
   {
-    id: "dt-named-params", lesson: "D1", topic: "Dart 函数", lang: "dart",
+    id: "dt-switch-expr", lesson: "14", topic: "Dart 控制流", lang: "dart",
+    gen: function (r) {
+      const sc = r.pick([95, 83, 66, 40]);
+      let g = "D";
+      if (sc >= 90) g = "A"; else if (sc >= 80) g = "B"; else if (sc >= 60) g = "C";
+      return mcq(r,
+        "score = " + sc + " 时打印什么？\n" + code("dart",
+          ["var g = switch (score) {",
+           "  >= 90 => 'A',", "  >= 80 => 'B',", "  >= 60 => 'C',",
+           "  _ => 'D',", "};", "print(g);"]),
+        g,
+        ["A", "B", "C"].filter(function (x) { return x !== g; }),
+        "新版 switch 是表达式，用 => 给出结果、_ 兜底，不需要写 break。");
+    }
+  }
+];
+
+/* ============================================================
+ * DART · 15 集合
+ * ============================================================ */
+const G_DART_15 = [
+  {
+    id: "dt-where", lesson: "15", topic: "Dart 集合", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "打印什么？\n" + code("dart",
+          ["var evens = [1, 2, 3, 4, 5, 6].where((e) => e.isEven).toList();",
+           "print(evens);"]),
+        "[2, 4, 6]",
+        ["[1, 3, 5]", "[2, 4, 6, 8]", "编译失败"],
+        "where 按条件过滤（对应推导式里的 if）；isEven 判断偶数；结果同样要 .toList()。");
+    }
+  },
+
+  {
+    id: "dt-empty-brace", lesson: "15", topic: "Dart 集合", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "打印的类型是什么？\n" + code("dart",
+          ["var x = {};", "print(x.runtimeType);"]),
+        "Map（字典）",
+        ["Set（集合）", "List（列表）", "编译失败"],
+        "空的 {} 默认是 Map 不是 Set；想要空 Set 必须写明 <int>{}。这是 Dart 经典坑。");
+    }
+  },
+
+  {
+    id: "dt-set", lesson: "15", topic: "Dart 集合", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "打印什么？\n" + code("dart",
+          ["var s = <int>{1, 2, 2, 3};", "print(s);"]),
+        "{1, 2, 3}",
+        ["{1, 2, 2, 3}", "[1, 2, 2, 3]", "编译失败"],
+        "Set 和 Python 的 set 一样自动去重，重复元素只保留一个。");
+    }
+  },
+
+  {
+    id: "dt-generic-type", lesson: "15", topic: "Dart 集合", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "哪一行会编译失败？\n" + code("dart",
+          ["List<int> a = [1, 2, 3];",
+           "List<int> b = [1, 2, 'a'];",
+           "List<String> c = ['x'];"]),
+        "List<int> b = [1, 2, 'a'];",
+        ["List<int> a = [1, 2, 3];", "List<String> c = ['x'];", "三行都能通过"],
+        "泛型 List<int> 规定盒子只能装 int，塞字符串在编译期就被拦下——这正是强类型帮你抓 bug。");
+    }
+  },
+
+  {
+    id: "dt-map-foreach", lesson: "15", topic: "Dart 集合", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "依次打印什么？\n" + code("dart",
+          ["var m = {'a': 1, 'b': 2};",
+           "m.forEach((k, v) => print('$k=$v'));"]),
+        "a=1、b=2",
+        ["1=a、2=b", "只打印 a=1", "编译失败"],
+        "Map 的 forEach 回调参数顺序是 (键, 值)，和 Python 的 for k,v in d.items() 对应。");
+    }
+  }
+];
+
+/* ============================================================
+ * DART · 16 函数
+ * ============================================================ */
+const G_DART_16 = [
+  {
+    id: "dt-named-params", lesson: "16", topic: "Dart 函数", lang: "dart",
     gen: function (r) {
       const opts = r.shuffle([
         { t: "describe('Bob', age: 21);", ok: true },
@@ -1614,8 +1763,9 @@ const G_DART_D1 = [
       };
     }
   },
+
   {
-    id: "dt-optional-positional", lesson: "D1", topic: "Dart 函数", lang: "dart",
+    id: "dt-optional-positional", lesson: "16", topic: "Dart 函数", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "打印什么？\n" + code("dart",
@@ -1627,8 +1777,9 @@ const G_DART_D1 = [
         "[] 是可选位置参数，不传就是 null，再用 ?? 给个兜底值。");
     }
   },
+
   {
-    id: "dt-arrow-anon", lesson: "D1", topic: "Dart 函数", lang: "dart",
+    id: "dt-arrow-anon", lesson: "16", topic: "Dart 函数", lang: "dart",
     gen: function (r) {
       const k = r.int(2, 4);
       const res = [1, 2, 3].map(function (e) { return e * k; });
@@ -1640,122 +1791,15 @@ const G_DART_D1 = [
         ["[1, 2, 3]", "编译失败", "[" + res.map(function (x) { return x + 1; }).join(", ") + "]"],
         "(e) => e*k 是匿名箭头函数（对应 Python lambda）；map 逐元素变换，结尾要 .toList() 才能变回列表。");
     }
-  },
-  {
-    id: "dt-where", lesson: "D1", topic: "Dart 集合", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "打印什么？\n" + code("dart",
-          ["var evens = [1, 2, 3, 4, 5, 6].where((e) => e.isEven).toList();",
-           "print(evens);"]),
-        "[2, 4, 6]",
-        ["[1, 3, 5]", "[2, 4, 6, 8]", "编译失败"],
-        "where 按条件过滤（对应推导式里的 if）；isEven 判断偶数；结果同样要 .toList()。");
-    }
-  },
-  {
-    id: "dt-empty-brace", lesson: "D1", topic: "Dart 集合", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "打印的类型是什么？\n" + code("dart",
-          ["var x = {};", "print(x.runtimeType);"]),
-        "Map（字典）",
-        ["Set（集合）", "List（列表）", "编译失败"],
-        "空的 {} 默认是 Map 不是 Set；想要空 Set 必须写明 <int>{}。这是 Dart 经典坑。");
-    }
-  },
-  {
-    id: "dt-set", lesson: "D1", topic: "Dart 集合", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "打印什么？\n" + code("dart",
-          ["var s = <int>{1, 2, 2, 3};", "print(s);"]),
-        "{1, 2, 3}",
-        ["{1, 2, 2, 3}", "[1, 2, 2, 3]", "编译失败"],
-        "Set 和 Python 的 set 一样自动去重，重复元素只保留一个。");
-    }
-  },
-  {
-    id: "dt-generic-type", lesson: "D1", topic: "Dart 集合", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "哪一行会编译失败？\n" + code("dart",
-          ["List<int> a = [1, 2, 3];",
-           "List<int> b = [1, 2, 'a'];",
-           "List<String> c = ['x'];"]),
-        "List<int> b = [1, 2, 'a'];",
-        ["List<int> a = [1, 2, 3];", "List<String> c = ['x'];", "三行都能通过"],
-        "泛型 List<int> 规定盒子只能装 int，塞字符串在编译期就被拦下——这正是强类型帮你抓 bug。");
-    }
-  },
-  {
-    id: "dt-cascade", lesson: "D1", topic: "Dart 运算符", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "打印什么？\n" + code("dart",
-          ["var list = <int>[]", "  ..add(1)", "  ..add(2);",
-           "print(list);"]),
-        "[1, 2]",
-        ["[1]", "编译失败", "[]"],
-        ".. 级联：对同一个对象连续下命令，每次都返回该对象本身，不用反复写变量名。");
-    }
-  },
-  {
-    id: "dt-switch-expr", lesson: "D1", topic: "Dart 控制流", lang: "dart",
-    gen: function (r) {
-      const sc = r.pick([95, 83, 66, 40]);
-      let g = "D";
-      if (sc >= 90) g = "A"; else if (sc >= 80) g = "B"; else if (sc >= 60) g = "C";
-      return mcq(r,
-        "score = " + sc + " 时打印什么？\n" + code("dart",
-          ["var g = switch (score) {",
-           "  >= 90 => 'A',", "  >= 80 => 'B',", "  >= 60 => 'C',",
-           "  _ => 'D',", "};", "print(g);"]),
-        g,
-        ["A", "B", "C"].filter(function (x) { return x !== g; }),
-        "新版 switch 是表达式，用 => 给出结果、_ 兜底，不需要写 break。");
-    }
-  },
-  {
-    id: "dt-late", lesson: "D1", topic: "Dart 变量", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "运行结果是？\n" + code("dart",
-          ["late String x;", "print(x);"]),
-        "运行时抛 LateInitializationError",
-        ["打印 null", "编译失败", "打印空字符串"],
-        "late 是你承诺「使用前一定赋值」；承诺兑现不了，编译器不拦，但运行到这一行就抛错。");
-    }
-  },
-  {
-    id: "dt-map-foreach", lesson: "D1", topic: "Dart 集合", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "依次打印什么？\n" + code("dart",
-          ["var m = {'a': 1, 'b': 2};",
-           "m.forEach((k, v) => print('$k=$v'));"]),
-        "a=1、b=2",
-        ["1=a、2=b", "只打印 a=1", "编译失败"],
-        "Map 的 forEach 回调参数顺序是 (键, 值)，和 Python 的 for k,v in d.items() 对应。");
-    }
-  },
-  {
-    id: "dt-entry-semicolon", lesson: "D1", topic: "Dart 基础", lang: "dart",
-    gen: function (r) {
-      return judge(
-        "判断说法：Dart 程序从 void main() 进入执行，且每条语句末尾必须写分号。",
-        true,
-        "说法正确。main() 是固定入口（Python 没有统一入口）；Dart 不靠换行结束语句，分号必须亲自写。");
-    }
   }
 ];
 
 /* ============================================================
- * DART · D2 类与对象
+ * DART · 17 类与对象
  * ============================================================ */
-const G_DART_D2 = [
+const G_DART_17 = [
   {
-    id: "dt-this-shortcut", lesson: "D2", topic: "类与构造", lang: "dart",
+    id: "dt-this-shortcut", lesson: "17", topic: "类与构造", lang: "dart",
     gen: function (r) {
       var name = r.pick(["MilkTea", "Matcha", "Coffee", "Taro"]);
       var price = r.int(3, 9);
@@ -1778,8 +1822,9 @@ const G_DART_D2 = [
         "Drink(this.name, this.price) 是 Dart 的语法糖：构造参数直接赋给同名字段，等价于在函数体里写 this.name = name; this.price = price;。");
     }
   },
+
   {
-    id: "dt-named-constructor", lesson: "D2", topic: "命名构造", lang: "dart",
+    id: "dt-named-constructor", lesson: "17", topic: "命名构造", lang: "dart",
     gen: function (r) {
       var item = r.pick(["milk", "matcha", "taro", "coffee"]);
       var qty = r.int(2, 6);
@@ -1804,8 +1849,9 @@ const G_DART_D2 = [
         "Dart 没有 Python 的 @classmethod，「第二种造法」用 类名.名字 命名构造；初始化列表 : 给字段赋值。fromJson/fromMap 是最常见的命名构造。");
     }
   },
+
   {
-    id: "dt-init-list", lesson: "D2", topic: "初始化列表", lang: "dart",
+    id: "dt-init-list", lesson: "17", topic: "初始化列表", lang: "dart",
     gen: function (r) {
       var unit = r.int(3, 9);
       var qty = r.int(2, 5);
@@ -1830,8 +1876,9 @@ const G_DART_D2 = [
         "冒号后的初始化列表在对象诞生前执行，total = unit * qty 即 " + unit + "×" + qty + "=" + total + "。final 字段也只能在这里或参数里赋值。");
     }
   },
+
   {
-    id: "dt-getter", lesson: "D2", topic: "getter / setter", lang: "dart",
+    id: "dt-getter", lesson: "17", topic: "getter / setter", lang: "dart",
     gen: function (r) {
       var price = r.int(3, 8);
       var qty = r.int(2, 5);
@@ -1855,8 +1902,9 @@ const G_DART_D2 = [
         "int get total => ... 是 getter，访问时像字段一样 o.total（不加括号），每次都现算，相当于 Python 的 @property。");
     }
   },
+
   {
-    id: "dt-setter-validate", lesson: "D2", topic: "getter / setter", lang: "dart",
+    id: "dt-setter-validate", lesson: "17", topic: "getter / setter", lang: "dart",
     gen: function (r) {
       var bad = r.pick([-5, 150, 200, -1]);
       return mcq(r,
@@ -1881,8 +1929,9 @@ const G_DART_D2 = [
         "setter 里 throw 是业务校验的正门（Dart 命令行默认不开 assert，不能靠 assert 拦）。异常在赋值那一刻抛出，后面的 print 走不到。");
     }
   },
+
   {
-    id: "dt-static-counter", lesson: "D2", topic: "static 成员", lang: "dart",
+    id: "dt-static-counter", lesson: "17", topic: "static 成员", lang: "dart",
     gen: function (r) {
       var n = r.int(2, 5);
       var lines = [];
@@ -1898,60 +1947,15 @@ const G_DART_D2 = [
         ["0", "1", "编译失败：static 变量不能在构造里改", "null"],
         "static 字段全类共享一份（像店里的总计数器），每个实例构造时 totalCreated++；访问要带类名 Drink.totalCreated。");
     }
-  },
-  {
-    id: "dt-factory-singleton", lesson: "D2", topic: "factory 构造", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "门店用 factory 构造做单例，两次 Shop() 拿到的是同一家吗？\n" +
-        code("dart", [
-          "class Shop {",
-          "  static final Shop _instance = Shop._();",
-          "  Shop._();",
-          "  factory Shop() => _instance;",
-          "}",
-          "",
-          "void main() {",
-          "  var a = Shop();",
-          "  var b = Shop();",
-          "  print(identical(a, b));",
-          "}"
-        ]),
-        "true",
-        ["false", "null", "编译失败：factory 不能返回对象", "运行时抛异常"],
-        "factory 构造不保证造新对象，每次都返回同一个 _instance（单例），所以 identical 为 true。Shop._() 是私有命名构造，外部无法直接 new。");
-    }
-  },
-  {
-    id: "dt-generic-box", lesson: "D2", topic: "泛型", lang: "dart",
-    gen: function (r) {
-      var word = r.pick(["milk", "tea", "pearl", "sugar"]);
-      return mcq(r,
-        "取餐盒是个泛型 Box<T>，声明成 Box<String> 后 value 打印什么？\n" +
-        code("dart", [
-          "class Box<T> {",
-          "  T value;",
-          "  Box(this.value);",
-          "}",
-          "",
-          "void main() {",
-          "  var box = Box<String>('" + word + "');",
-          "  print(box.value);",
-          "}"
-        ]),
-        word,
-        ["编译失败：String 不能填给 T", "null", "Instance of 'Box'", "运行时抛异常"],
-        "Box<T> 是泛型类，T 是占位类型；Box<String> 把 T 钉成 String，value 就是 String，直接打印内容。相当于 Python 里给盒子贴「只能装字符串」的标签。");
-    }
   }
 ];
 
 /* ============================================================
- * DART · D3 继承 / 抽象 / 接口 / mixin / enum
+ * DART · 18 继承接口混入枚举
  * ============================================================ */
-const G_DART_D3 = [
+const G_DART_18 = [
   {
-    id: "dt-super-call", lesson: "D3", topic: "继承", lang: "dart",
+    id: "dt-super-call", lesson: "18", topic: "继承", lang: "dart",
     gen: function (r) {
       var name = r.pick(["classic", "jasmine", "oolong", "taro"]);
       var pearls = r.int(1, 4);
@@ -1977,8 +1981,9 @@ const G_DART_D3 = [
         "子类初始化列表里 super(name) 调用父类构造，把 name 交给父类字段（类似 Python 的 super().__init__(name)，但写在冒号后）。");
     }
   },
+
   {
-    id: "dt-override-poly", lesson: "D3", topic: "多态", lang: "dart",
+    id: "dt-override-poly", lesson: "18", topic: "多态", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "变量声明成父类 Drink，实际装的是子类 Coffee，调用 desc() 打印什么？\n" +
@@ -2001,8 +2006,9 @@ const G_DART_D3 = [
         "多态看「对象实际是谁」而不是变量声明成谁：运行时对象是 Coffee，就调 Coffee 重写后的 desc()。@override 表示重写父类方法。");
     }
   },
+
   {
-    id: "dt-abstract-new", lesson: "D3", topic: "抽象类", lang: "dart",
+    id: "dt-abstract-new", lesson: "18", topic: "抽象类", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "Drink 是抽象类（菜单上的品类），直接 Drink() 想造一杯，结果？\n" +
@@ -2021,8 +2027,9 @@ const G_DART_D3 = [
         "abstract class 像「饮品」这个概念，不能直接端给客人，必须由具体子类（奶茶/咖啡）实现 serve() 后才能 new。");
     }
   },
+
   {
-    id: "dt-implements-all", lesson: "D3", topic: "接口 implements", lang: "dart",
+    id: "dt-implements-all", lesson: "18", topic: "接口 implements", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "VipDiscount 用 implements 签下 Discount 接口，却没重写 apply，结果？\n" +
@@ -2043,8 +2050,9 @@ const G_DART_D3 = [
         "Dart 没有 interface 关键字，类本身就是一份接口；implements 是「签合同」，合同里每个成员都必须自己重写，不白送实现（extends 才继承实现）。");
     }
   },
+
   {
-    id: "dt-mixin-with", lesson: "D3", topic: "mixin", lang: "dart",
+    id: "dt-mixin-with", lesson: "18", topic: "mixin", lang: "dart",
     gen: function (r) {
       var n = r.int(2, 6);
       var calls = [];
@@ -2069,8 +2077,9 @@ const G_DART_D3 = [
         "mixin 是「技能包」，with 把技能贴到类上，Order 白得 points 字段和 addStamp 方法，盖 " + n + " 次就是 " + n + "。mixin 描述「能做什么」，不占继承位。");
     }
   },
+
   {
-    id: "dt-mixin-on", lesson: "D3", topic: "mixin", lang: "dart",
+    id: "dt-mixin-on", lesson: "18", topic: "mixin", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：`mixin Cashier on Shop` 里的 on 表示这个 mixin 只能被 Shop 及其子类使用，" +
@@ -2088,8 +2097,9 @@ const G_DART_D3 = [
         "on Shop 是 mixin 的使用约束：只有 Shop 家族才能 with Cashier，因此 mixin 体里能放心调用 Shop 的 open()。");
     }
   },
+
   {
-    id: "dt-enhanced-enum", lesson: "D3", topic: "枚举 enum", lang: "dart",
+    id: "dt-enhanced-enum", lesson: "18", topic: "枚举 enum", lang: "dart",
     gen: function (r) {
       var pick = r.pick([{ k: "small", v: 8 }, { k: "medium", v: 12 }, { k: "large", v: 16 }]);
       return mcq(r,
@@ -2110,8 +2120,9 @@ const G_DART_D3 = [
         "增强枚举（enhanced enum）可以带字段、构造和方法，像一份固定菜单；每个枚举值在声明时把 oz 填好，" + pick.k + " 对应 " + pick.v + "。");
     }
   },
+
   {
-    id: "dt-super-params", lesson: "D3", topic: "继承", lang: "dart",
+    id: "dt-super-params", lesson: "18", topic: "继承", lang: "dart",
     gen: function (r) {
       var name = r.pick(["latte", "mocha", "americano", "cocoa"]);
       return mcq(r,
@@ -2139,11 +2150,84 @@ const G_DART_D3 = [
 ];
 
 /* ============================================================
- * DART · D4 异常体系 + Future / async-await
+ * DART · 19 空安全异常与库
  * ============================================================ */
-const G_DART_D4 = [
+const G_DART_19 = [
   {
-    id: "dt-throw-custom", lesson: "D4", topic: "自定义异常", lang: "dart",
+    id: "dt-nullable-declare", lesson: "19", topic: "空安全", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "哪一行会编译失败？\n" + code("dart",
+          ["String? a = null;", "int? b;", "String c = null;"]),
+        "String c = null;",
+        ["String? a = null;", "int? b;", "三行都能通过"],
+        "Dart 默认类型不允许 null；必须在类型后加 ? 显式声明「这个座位可以空」。");
+    }
+  },
+
+  {
+    id: "dt-safe-call", lesson: "19", topic: "空安全", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "打印什么？\n" + code("dart",
+          ["String? s = null;", "print(s?.length);"]),
+        "null",
+        ["崩溃，抛异常", "0", "空字符串"],
+        "?. 是安全呼叫：左边是 null 就整个返回 null，不继续往下走，程序不崩。");
+    }
+  },
+
+  {
+    id: "dt-coalesce", lesson: "19", topic: "空安全", lang: "dart",
+    gen: function (r) {
+      const d = r.pick(["Guest", "-", "unknown"]);
+      return mcq(r,
+        "打印什么？\n" + code("dart",
+          ["String? s;", "print(s ?? '" + d + "');"]),
+        d,
+        ["null", "空字符串", "编译失败"],
+        "?? 是备胎：左边不为 null 用左边，左边为 null 才用右边的默认值。");
+    }
+  },
+
+  {
+    id: "dt-if-null-assign", lesson: "19", topic: "空安全", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "打印什么？\n" + code("dart",
+          ["String? x;", "x ??= 'default';", "print(x);"]),
+        "default",
+        ["null", "空字符串", "编译失败"],
+        "??= 只在变量为 null 时才赋值，已经有值就不动它。");
+    }
+  },
+
+  {
+    id: "dt-bang", lesson: "19", topic: "空安全", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "运行结果是？\n" + code("dart",
+          ["String? s = null;", "print(s!);"]),
+        "运行时抛异常",
+        ["编译失败（过不了编译）", "打印 null", "正常打印空字符串"],
+        "! 是空断言：你向编译器担保它不是 null。能编译通过，但运行时真是 null 就当场崩溃（Null check operator used on a null value）。");
+    }
+  },
+
+  {
+    id: "dt-late", lesson: "19", topic: "Dart 变量", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "运行结果是？\n" + code("dart",
+          ["late String x;", "print(x);"]),
+        "运行时抛 LateInitializationError",
+        ["打印 null", "编译失败", "打印空字符串"],
+        "late 是你承诺「使用前一定赋值」；承诺兑现不了，编译器不拦，但运行到这一行就抛错。");
+    }
+  },
+
+  {
+    id: "dt-throw-custom", lesson: "19", topic: "自定义异常", lang: "dart",
     gen: function (r) {
       var item = r.pick(["taro", "matcha", "pearl", "cheese"]);
       return mcq(r,
@@ -2167,8 +2251,9 @@ const G_DART_D4 = [
         "Dart 自定义异常惯例 implements Exception（不是必须继承某种类）；on 类型 catch (e) 按类型精准接住，e.item 是缺货原料。");
     }
   },
+
   {
-    id: "dt-catch-order", lesson: "D4", topic: "异常捕获顺序", lang: "dart",
+    id: "dt-catch-order", lesson: "19", topic: "异常捕获顺序", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "MySubError 是 MyError 的子类，但 catch 把父类写在了前面，实际哪个 catch 接住？\n" +
@@ -2191,8 +2276,9 @@ const G_DART_D4 = [
         "catch 从上往下匹配，子类 is-a 父类，父类写前面就把子类一起截走（分析器会警告 B 不可达）。正门：子类 catch 在前、父类兜底在后，和 Python except 顺序同理。");
     }
   },
+
   {
-    id: "dt-finally-order", lesson: "D4", topic: "finally", lang: "dart",
+    id: "dt-finally-order", lesson: "19", topic: "finally", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "try 里直接 return，finally 还夹着一句打印，两行输出的先后是？\n" +
@@ -2214,8 +2300,9 @@ const G_DART_D4 = [
         "finally 在函数真正把返回值交出去之前执行，所以先打印 cleanup，再把 tea 返回给调用处打印。关文件、释放资源都放 finally。");
     }
   },
+
   {
-    id: "dt-rethrow", lesson: "D4", topic: "rethrow", lang: "dart",
+    id: "dt-rethrow", lesson: "19", topic: "rethrow", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：在 catch 里做完记录（打日志）后用 rethrow，可以把原异常连同原始调用栈继续向上抛，" +
@@ -2232,8 +2319,9 @@ const G_DART_D4 = [
         "rethrow 把当前异常原样向上抛并保留原始 stack trace；throw e 会从新位置重新抛、丢失原始栈。记日志后继续抛的正门就是 rethrow。");
     }
   },
+
   {
-    id: "dt-tryparse", lesson: "D4", topic: "tryParse", lang: "dart",
+    id: "dt-tryparse", lesson: "19", topic: "tryParse", lang: "dart",
     gen: function (r) {
       var bad = r.pick(["abc", "tea", "x9", "12a"]);
       return mcq(r,
@@ -2248,8 +2336,31 @@ const G_DART_D4 = [
         "int.parse 转不了会抛异常；int.tryParse 转不了安静地返回 null，正好配合空安全写 ?? 0 之类的兜底，是处理用户输入的正门。");
     }
   },
+
   {
-    id: "dt-async-future-instance", lesson: "D4", topic: "Future 基础", lang: "dart",
+    id: "dt-object-no-method", lesson: "19", topic: "dynamic / Object", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "变量声明成 Object，实际装的是字符串，直接取 length，结果？\n" +
+        code("dart", [
+          "void main() {",
+          "  Object x = 'milk';",
+          "  print(x.length);",
+          "}"
+        ]),
+        "编译失败：Object 类型上没有 length",
+        ["4", "运行时抛 NoSuchMethodError", "null", "打印 4 但有警告"],
+        "Object 是「最保守的盒子」，编译器只许你用 Object 上有的方法，length 要先 is String 判断或 as 转换。想绕过编译检查得用 dynamic（但出错就拖到运行时）。");
+    }
+  }
+];
+
+/* ============================================================
+ * DART · 20 异步 Future 与 Stream
+ * ============================================================ */
+const G_DART_20 = [
+  {
+    id: "dt-async-future-instance", lesson: "20", topic: "Future 基础", lang: "dart",
     gen: function (r) {
       var n = r.int(10, 99);
       return mcq(r,
@@ -2268,8 +2379,9 @@ const G_DART_D4 = [
         "async 函数立刻返回一张「取餐小票」Future，小票本身不是餐。不 await 拿到的就是 Future<int> 实例；要拿里面的 " + n + " 必须 await（或 .then）。");
     }
   },
+
   {
-    id: "dt-await-serial", lesson: "D4", topic: "async / await", lang: "dart",
+    id: "dt-await-serial", lesson: "20", topic: "async / await", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "a 等 100ms 打印 A，b 等 50ms 打印 B。main 里依次 await a()、await b()，输出顺序是？\n" +
@@ -2293,8 +2405,9 @@ const G_DART_D4 = [
         "await 是「站在柜台死等这一单」：a 没回来绝不会启动 b，所以即使 b 只要 50ms 也得排在 A 后面。串行总耗时约 150ms。");
     }
   },
+
   {
-    id: "dt-future-wait", lesson: "D4", topic: "Future.wait 并行", lang: "dart",
+    id: "dt-future-wait", lesson: "20", topic: "Future.wait 并行", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "同样的 a（100ms）和 b（50ms），改成 Future.wait 一起下单，输出顺序是？\n" +
@@ -2309,8 +2422,9 @@ const G_DART_D4 = [
         "Future.wait 让两个 Future 同时开跑（并行下单），快的 b 先回来打印 B，然后 A，全部完成后才走 C。总耗时≈最慢的 100ms 而不是相加。");
     }
   },
+
   {
-    id: "dt-then-catcherror", lesson: "D4", topic: "Future 链式", lang: "dart",
+    id: "dt-then-catcherror", lesson: "20", topic: "Future 链式", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "risky() 一定抛错，链尾挂了 catchError，最终打印什么？\n" +
@@ -2330,8 +2444,9 @@ const G_DART_D4 = [
         "Future 的错误沿链向下传：then 没接住，被后面的 catchError 接住处理，相当于 try/catch 的小票版。不挂 catchError 才会变成未捕获异常。");
     }
   },
+
   {
-    id: "dt-unawaited", lesson: "D4", topic: "async / await", lang: "dart",
+    id: "dt-unawaited", lesson: "20", topic: "async / await", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：在普通函数里调用一个 async 函数却不写 await，调用处不会等它完成，会继续立刻往下执行。\n" +
@@ -2344,15 +2459,10 @@ const G_DART_D4 = [
         true,
         "不 await 就像「小票塞兜里先走」，调用处立即继续；warmUp 在后台事件队列里跑。await 是 Dart 版的「等我一下」，漏写是异步 bug 第一大户。");
     }
-  }
-];
+  },
 
-/* ============================================================
- * DART · D5 Stream / 事件循环 / isolate
- * ============================================================ */
-const G_DART_D5 = [
   {
-    id: "dt-periodic-take", lesson: "D5", topic: "Stream", lang: "dart",
+    id: "dt-periodic-take", lesson: "20", topic: "Stream", lang: "dart",
     gen: function (r) {
       var n = r.int(2, 4);
       var seq = [];
@@ -2374,8 +2484,9 @@ const G_DART_D5 = [
         "Stream.periodic 像传送带每秒来一件，take(" + n + ") 只要前 " + n + " 件（0 到 " + (n - 1) + "）；await for 听完整个流才往下走，最后打印 done。");
     }
   },
+
   {
-    id: "dt-listen-callbacks", lesson: "D5", topic: "listen 回调", lang: "dart",
+    id: "dt-listen-callbacks", lesson: "20", topic: "listen 回调", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "流先推两个数，随后抛错。listen 三个回调都挂上，输出顺序是？\n" +
@@ -2399,8 +2510,9 @@ const G_DART_D5 = [
         "listen 三个回调各司其职：数据走 onData、错误走 onError、流关闭走 onDone；错误被 onError 接住后流正常收尾，onDone 仍会调用。");
     }
   },
+
   {
-    id: "dt-cancel", lesson: "D5", topic: "订阅取消", lang: "dart",
+    id: "dt-cancel", lesson: "20", topic: "订阅取消", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：对 StreamSubscription 调用 cancel() 之后，即使传送带还在推事件，" +
@@ -2415,8 +2527,9 @@ const G_DART_D5 = [
         "cancel 等于「摘掉耳机」，传送带照转但你不再收听；页面销毁时必须 cancel 监听，否则是内存泄漏第一大户。");
     }
   },
+
   {
-    id: "dt-single-sub-twice", lesson: "D5", topic: "单订阅流", lang: "dart",
+    id: "dt-single-sub-twice", lesson: "20", topic: "单订阅流", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "普通单订阅流被 listen 了两次，结果是？\n" +
@@ -2438,8 +2551,9 @@ const G_DART_D5 = [
         "普通 Stream 是「专线电话」，只能有一个监听者，第二次 listen 当场抛 StateError: Stream has already been listened to；要多人收听用 asBroadcastStream()。");
     }
   },
+
   {
-    id: "dt-broadcast", lesson: "D5", topic: "广播流", lang: "dart",
+    id: "dt-broadcast", lesson: "20", topic: "广播流", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：把单订阅流转成广播流（asBroadcastStream）后，可以同时挂多个 listen，" +
@@ -2455,8 +2569,9 @@ const G_DART_D5 = [
         "广播流像电台，多人可同时收听；但注意广播流不缓存、不补发，晚加入的监听者听不到加入前的事件。");
     }
   },
+
   {
-    id: "dt-async-star", lesson: "D5", topic: "async* / yield", lang: "dart",
+    id: "dt-async-star", lesson: "20", topic: "async* / yield", lang: "dart",
     gen: function (r) {
       var n = r.int(3, 5);
       var seq = [];
@@ -2481,8 +2596,9 @@ const G_DART_D5 = [
         "async* 是 Stream 生成器（Python 生成器的传送带版）：每次 yield 推出一件就暂停，等收听者取走再继续，循环从 " + n + " 倒数到 1。");
     }
   },
+
   {
-    id: "dt-microtask-order", lesson: "D5", topic: "事件循环", lang: "dart",
+    id: "dt-microtask-order", lesson: "20", topic: "事件循环", lang: "dart",
     gen: function (r) {
       return mcq(r,
         "main 里安排了一个普通 Future 任务 B 和一个微任务 C，输出顺序是？\n" +
@@ -2499,8 +2615,9 @@ const G_DART_D5 = [
         "同步代码先跑完（A、D）；事件循环每处理一个事件前先清空微任务队列，所以 microtask 的 C 插队在普通事件队列的 B 前面。微任务像「举手就必须先处理」的急件。");
     }
   },
+
   {
-    id: "dt-isolate", lesson: "D5", topic: "isolate", lang: "dart",
+    id: "dt-isolate", lesson: "20", topic: "isolate", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：Isolate.run 把重计算丢到独立 isolate（独立内存、独立线程）里跑，" +
@@ -2520,11 +2637,71 @@ const G_DART_D5 = [
 ];
 
 /* ============================================================
- * DART · D6 收口：extension / 数据类 / JSON / dart:io
+ * DART · 21 进阶语法
  * ============================================================ */
-const G_DART_D6 = [
+const G_DART_21 = [
   {
-    id: "dt-extension", lesson: "D6", topic: "extension", lang: "dart",
+    id: "dt-cascade", lesson: "21", topic: "Dart 运算符", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "打印什么？\n" + code("dart",
+          ["var list = <int>[]", "  ..add(1)", "  ..add(2);",
+           "print(list);"]),
+        "[1, 2]",
+        ["[1]", "编译失败", "[]"],
+        ".. 级联：对同一个对象连续下命令，每次都返回该对象本身，不用反复写变量名。");
+    }
+  },
+
+  {
+    id: "dt-factory-singleton", lesson: "21", topic: "factory 构造", lang: "dart",
+    gen: function (r) {
+      return mcq(r,
+        "门店用 factory 构造做单例，两次 Shop() 拿到的是同一家吗？\n" +
+        code("dart", [
+          "class Shop {",
+          "  static final Shop _instance = Shop._();",
+          "  Shop._();",
+          "  factory Shop() => _instance;",
+          "}",
+          "",
+          "void main() {",
+          "  var a = Shop();",
+          "  var b = Shop();",
+          "  print(identical(a, b));",
+          "}"
+        ]),
+        "true",
+        ["false", "null", "编译失败：factory 不能返回对象", "运行时抛异常"],
+        "factory 构造不保证造新对象，每次都返回同一个 _instance（单例），所以 identical 为 true。Shop._() 是私有命名构造，外部无法直接 new。");
+    }
+  },
+
+  {
+    id: "dt-generic-box", lesson: "21", topic: "泛型", lang: "dart",
+    gen: function (r) {
+      var word = r.pick(["milk", "tea", "pearl", "sugar"]);
+      return mcq(r,
+        "取餐盒是个泛型 Box<T>，声明成 Box<String> 后 value 打印什么？\n" +
+        code("dart", [
+          "class Box<T> {",
+          "  T value;",
+          "  Box(this.value);",
+          "}",
+          "",
+          "void main() {",
+          "  var box = Box<String>('" + word + "');",
+          "  print(box.value);",
+          "}"
+        ]),
+        word,
+        ["编译失败：String 不能填给 T", "null", "Instance of 'Box'", "运行时抛异常"],
+        "Box<T> 是泛型类，T 是占位类型；Box<String> 把 T 钉成 String，value 就是 String，直接打印内容。相当于 Python 里给盒子贴「只能装字符串」的标签。");
+    }
+  },
+
+  {
+    id: "dt-extension", lesson: "21", topic: "extension", lang: "dart",
     gen: function (r) {
       var x = r.int(2, 9);
       return mcq(r,
@@ -2543,24 +2720,9 @@ const G_DART_D6 = [
         "extension 像在租来的墙上贴挂钩：不改 int 源码，就能给它挂上 triple()；" + x + "×3=" + (x * 3) + "。");
     }
   },
+
   {
-    id: "dt-object-no-method", lesson: "D6", topic: "dynamic / Object", lang: "dart",
-    gen: function (r) {
-      return mcq(r,
-        "变量声明成 Object，实际装的是字符串，直接取 length，结果？\n" +
-        code("dart", [
-          "void main() {",
-          "  Object x = 'milk';",
-          "  print(x.length);",
-          "}"
-        ]),
-        "编译失败：Object 类型上没有 length",
-        ["4", "运行时抛 NoSuchMethodError", "null", "打印 4 但有警告"],
-        "Object 是「最保守的盒子」，编译器只许你用 Object 上有的方法，length 要先 is String 判断或 as 转换。想绕过编译检查得用 dynamic（但出错就拖到运行时）。");
-    }
-  },
-  {
-    id: "dt-eq-hashcode", lesson: "D6", topic: "不可变数据类", lang: "dart",
+    id: "dt-eq-hashcode", lesson: "21", topic: "不可变数据类", lang: "dart",
     gen: function (r) {
       var item = r.pick(["tea", "milk", "coffee", "taro"]);
       return mcq(r,
@@ -2586,8 +2748,9 @@ const G_DART_D6 = [
         "默认 == 比的是「是不是同一个对象」（引用）；重写 == 必须同时重写 hashCode，Set/Map 才认这两杯是同一个东西，contains 返回 true。");
     }
   },
+
   {
-    id: "dt-copy-with", lesson: "D6", topic: "不可变数据类", lang: "dart",
+    id: "dt-copy-with", lesson: "21", topic: "不可变数据类", lang: "dart",
     gen: function (r) {
       var item = r.pick(["tea", "milk", "cocoa"]);
       var q = r.int(2, 9);
@@ -2612,8 +2775,36 @@ const G_DART_D6 = [
         "copyWith 像复印件改栏：只传 qty，item 用 ?? 保留原件的 " + item + "，得到「" + item + " " + q + "」。不可变对象不就地改，一律复印改栏。");
     }
   },
+
   {
-    id: "dt-json-runtime-type", lesson: "D6", topic: "JSON", lang: "dart",
+    id: "dt-tostring", lesson: "21", topic: "不可变数据类", lang: "dart",
+    gen: function (r) {
+      var name = r.pick(["milk", "tea", "coffee"]);
+      return mcq(r,
+        "Drink 重写了 toString，print 一杯 " + name + " 显示什么？\n" +
+        code("dart", [
+          "class Drink {",
+          "  String name;",
+          "  Drink(this.name);",
+          "  @override",
+          "  String toString() => 'Drink($name)';",
+          "}",
+          "",
+          "void main() => print(Drink('" + name + "'));"
+        ]),
+        "Drink(" + name + ")",
+        ["Instance of 'Drink'", name, "null", "编译失败：toString 不能重写"],
+        "不重写时 print 对象只给 Instance of 'Drink'；重写 toString 像印名片，打印和调试日志直接显示可读内容，是数据类三件套（== / hashCode / toString）之一。");
+    }
+  }
+];
+
+/* ============================================================
+ * DART · 22 阶段项目与上机考试
+ * ============================================================ */
+const G_DART_22 = [
+  {
+    id: "dt-json-runtime-type", lesson: "22", topic: "JSON", lang: "dart",
     gen: function (r) {
       var n = r.int(2, 9);
       return mcq(r,
@@ -2631,8 +2822,9 @@ const G_DART_D6 = [
         "jsonDecode 产出 Map<String, dynamic>，无小数点的数字收编成 int（有小数点才是 double）；dynamic 是声明类型，runtimeType 打印真实类型 int。");
     }
   },
+
   {
-    id: "dt-fromjson", lesson: "D6", topic: "JSON", lang: "dart",
+    id: "dt-fromjson", lesson: "22", topic: "JSON", lang: "dart",
     gen: function (r) {
       var q = r.int(2, 9);
       return mcq(r,
@@ -2656,29 +2848,9 @@ const G_DART_D6 = [
         "fromJson 是「海关收编」：散装 Map 经工厂构造变成有类型的 Order，as String / as int 把 dynamic 钉成具体类型，" + q + " 是 int 直接打印。");
     }
   },
+
   {
-    id: "dt-tostring", lesson: "D6", topic: "不可变数据类", lang: "dart",
-    gen: function (r) {
-      var name = r.pick(["milk", "tea", "coffee"]);
-      return mcq(r,
-        "Drink 重写了 toString，print 一杯 " + name + " 显示什么？\n" +
-        code("dart", [
-          "class Drink {",
-          "  String name;",
-          "  Drink(this.name);",
-          "  @override",
-          "  String toString() => 'Drink($name)';",
-          "}",
-          "",
-          "void main() => print(Drink('" + name + "'));"
-        ]),
-        "Drink(" + name + ")",
-        ["Instance of 'Drink'", name, "null", "编译失败：toString 不能重写"],
-        "不重写时 print 对象只给 Instance of 'Drink'；重写 toString 像印名片，打印和调试日志直接显示可读内容，是数据类三件套（== / hashCode / toString）之一。");
-    }
-  },
-  {
-    id: "dt-file-async", lesson: "D6", topic: "dart:io", lang: "dart",
+    id: "dt-file-async", lesson: "22", topic: "dart:io", lang: "dart",
     gen: function (r) {
       return judge(
         "判断说法：dart:io 里 File('a.txt').readAsString() 是异步方法，返回 Future<String>；" +
@@ -2697,12 +2869,12 @@ const G_DART_D6 = [
 
 /* ---------- registry ---------- */
 const GENERATORS = []
-  .concat(G_PY_C1).concat(G_PY_C2).concat(G_PY_C3).concat(G_PY_C4)
-  .concat(G_PY_C5).concat(G_PY_C6).concat(G_PY_C7).concat(G_PY_C8)
-  .concat(G_PY_C9).concat(G_PY_C10)
-  .concat(G_DART_D1)
-  .concat(G_DART_D2).concat(G_DART_D3).concat(G_DART_D4)
-  .concat(G_DART_D5).concat(G_DART_D6);
+  .concat(G_PY_01).concat(G_PY_02).concat(G_PY_03).concat(G_PY_04)
+  .concat(G_PY_05).concat(G_PY_06).concat(G_PY_07).concat(G_PY_08)
+  .concat(G_PY_09).concat(G_PY_10).concat(G_PY_11)
+  .concat(G_DART_12).concat(G_DART_13).concat(G_DART_14).concat(G_DART_15)
+  .concat(G_DART_16).concat(G_DART_17).concat(G_DART_18).concat(G_DART_19)
+  .concat(G_DART_20).concat(G_DART_21).concat(G_DART_22);
 
 
 /* ============== app code ============== */
@@ -2722,15 +2894,14 @@ const GENERATORS = []
   var COOLDOWN_MS = 30 * 24 * 60 * 60 * 1000;
   var MODES = { 1: "热身", 5: "小测", 10: "标准卷", 24: "考试" };
   var TYPE_LABEL = { single: "单选题", multi: "多选题（全对才得分）", judge: "判断题", blank: "填空题" };
-  var LANG_ORDER = { python: 0, dart: 1, flutter: 2 };
-  var LANG_SHORT = { python: "Py", dart: "Dt", flutter: "Fl" };
-  var LANG_NAME = { python: "Python", dart: "Dart", flutter: "Flutter" };
-  // 课程系列（与学习约定一致）：C=Python 地基、D=Dart 迁移、E=FastAPI 后端、F=Flutter 移动端
+  var LANG_ORDER = { python: 0, dart: 1 };
+  var LANG_SHORT = { python: "Py", dart: "Dt" };
+  var LANG_NAME = { python: "Python", dart: "Dart" };
+  // 课程按语言分组，编号与仓库讲义一致（纯数字，废弃 C/D/E/F 系列前缀）：
+  // Python 01–11、Dart 12–22
   var SERIES = [
-    { lang: "python", prefix: "C", label: "C · Python" },
-    { lang: "dart", prefix: "D", label: "D · Dart" },
-    { lang: "python", prefix: "E", label: "E · 后端" },
-    { lang: "flutter", prefix: "F", label: "F · Flutter" }
+    { lang: "python", label: "Python" },
+    { lang: "dart", label: "Dart" }
   ];
   var nowMs = Date.now; // 测试可替换以模拟时间流逝
 
@@ -2766,7 +2937,7 @@ const GENERATORS = []
     var m = /(\d+)/.exec(ls);
     return m ? parseInt(m[1], 10) : 0;
   }
-  // coverage 启用 ∩ 实际拥有生成器的课程（C11 启用但无生成器，不会出现）
+  // coverage 启用 ∩ 实际拥有生成器的课程（如 Python 第 11 课项目课启用但无生成器，不会出现）
   function availableLessons() {
     var seen = {};
     var out = [];
@@ -2803,10 +2974,14 @@ const GENERATORS = []
     var saved = load(H_SCOPE, null);
     var s = emptyScope();
     if (saved && typeof saved === "object") {
+      // 旧系列编号（C/D/E/F 前缀）已废弃：检测到就直接回退为全选，
+      // 避免学员存过的 C1~C11 / D1~D6 被过滤后整门语言变成没勾
+      var hasOld = Object.keys(saved).some(function (lang) {
+        return (saved[lang] || []).some(function (ls) { return /^[C-F]\d+$/.test(ls); });
+      });
+      if (hasOld) return defaultScope();
       Object.keys(allow).forEach(function (lang) {
         var have = Array.isArray(saved[lang]) ? saved[lang] : [];
-        // 旧编号迁移：Dart 第一课曾叫 F1，现统一为 D1
-        if (lang === "dart") have = have.map(function (ls) { return ls === "F1" ? "D1" : ls; });
         var uniq = [];
         have.filter(function (ls) { return allow[lang][ls]; }).forEach(function (ls) {
           if (uniq.indexOf(ls) < 0) uniq.push(ls);
@@ -2958,10 +3133,13 @@ const GENERATORS = []
     SERIES.forEach(function (s) {
       var block = COVERAGE[s.lang] || {};
       var lessons = Object.keys(block).filter(function (ls) {
-        return ls.charAt(0) === s.prefix;
+        return /^\d+$/.test(ls);   // 课程编号为纯数字，废弃 C/D/E/F 前缀
       }).sort(function (a, b) { return lessonNum(a) - lessonNum(b); });
       if (!lessons.length) return;
-      html += '<div class="scope-group"><span class="glabel">' + s.label + '</span><div class="chips">';
+      var label = lessons.length > 1
+        ? s.label + "（" + lessons[0] + "–" + lessons[lessons.length - 1] + "）"
+        : s.label + "（" + lessons[0] + "）";
+      html += '<div class="scope-group"><span class="glabel">' + label + '</span><div class="chips">';
       lessons.forEach(function (ls) {
         var open = !!openMap[s.lang + "/" + ls];
         var on = open && selScope[s.lang] && selScope[s.lang].indexOf(ls) >= 0;
@@ -3248,9 +3426,9 @@ const GENERATORS = []
         "<ul>" +
         "<li><b>题量</b>：1 题热身、5 题小测、10 题标准卷、24 题考试模式。</li>" +
         "<li><b>语言</b>：全部 / Python / Dart。</li>" +
-        "<li><b>出题课程</b>：只勾你已经学过的课——学到 C5 就只勾 C1–C5，没学的课勾了会做不出。" +
-        "进度不同的人用同一份考卷，各勾各的就行。</li>" +
-        "<li>课程按系列排列：<b>C</b> 是 Python 地基、<b>D</b> 是 Dart、<b>E</b> 是后端、<b>F</b> 是 Flutter；" +
+        "<li><b>出题课程</b>：只勾你已经学过的课——学到第 5 课就只勾 01–05，学到第 18 课就把 Dart 的 12–18 也勾上。" +
+        "没学的课勾了会做不出；进度不同的人用同一份考卷，各勾各的就行。</li>" +
+        "<li>课程编号与讲义完全一致：<b>Python 01–11</b>、<b>Dart 12–22</b>；" +
         "还没学到的课显示为<b>虚线灰显</b>，点不动也不会出题。</li>" +
         "</ul><p>勾选会记在本浏览器里，下次打开保持不变。</p>"
     },
