@@ -1,16 +1,6 @@
 # ============================================
 # 第 29 课 课后作业 · 聚合分组与改删数据（Python）
 # 姓名：____________    日期：____________
-#
-# 做题规矩：
-# 1. 本文件没有任何现成代码，请你自己从头敲；
-# 2. 可以翻看《第29课_讲义》里的例题，看懂后自己变通；
-# 3. 这是纯 Python 程序：终端执行  python 第29课_作业.py
-#    结果直接打印在终端，把真实结果填进注释；
-# 4. 数据库文件 employees.db 会生成在作业文件同目录；
-#    想清空重来，删掉 employees.db 再运行；
-# 5. 问AI！
-# 6. 请填写姓名，日期。
 # ============================================
 
 import sqlite3
@@ -35,9 +25,6 @@ import sqlite3
 # 本题要用到的语法：
 #   sqlite3.connect( )、conn.row_factory = sqlite3.Row、cursor( )、
 #   CREATE TABLE IF NOT EXISTS、executemany( ) + ? 占位符、commit( )
-# 和例题的不同（注意变通）：
-#   例题的表是 bills（金额 amount REAL 小数）；
-#   本题是 employees（工资 salary INTEGER 整数），列名也不同。
 # 怎么验收（把结果填在横线上）：
 #   运行后同目录有没有生成 employees.db？______
 #   用 SELECT COUNT(*) 确认插入人数，打印 = ______ 人
@@ -53,9 +40,6 @@ import sqlite3
 # 本题要用到的语法：
 #   GROUP BY department、COUNT(*)、AVG(salary)、MAX(salary)、
 #   ROUND(AVG(salary), 2)、ORDER BY 聚合结果 DESC
-# 和例题的不同（注意变通）：
-#   例题按 category 分组统计金额；本题按 department 分组统计工资，
-#   并且多了一个 MAX，排序字段从 SUM 换成 AVG。
 # 怎么验收（把结果填在横线上）：
 #   一共打印几个部门？______
 #   技术部：人数 ______，平均工资 ______，最高工资 ______
@@ -73,9 +57,6 @@ import sqlite3
 #   打印出符合条件的部门名称和人数。
 # 本题要用到的语法：
 #   GROUP BY department、COUNT(*) AS n、HAVING COUNT(*) >= 3
-# 和例题的不同（注意变通）：
-#   例题 HAVING 筛的是 SUM(amount) > 50（按总金额筛组）；
-#   本题筛的是 COUNT(*) >= 3（按人数筛组），条件里是聚合函数不是普通列。
 # 怎么验收（把结果填在横线上）：
 #   符合条件的部门有几个？______
 #   是哪个部门、多少人？______________
@@ -95,9 +76,6 @@ import sqlite3
 #   UPDATE employees SET salary = ? WHERE id = ?、
 #   UPDATE employees SET salary = salary + 500 WHERE department = ?、
 #   cur.rowcount、if 判断、commit( )
-# 和例题的不同（注意变通）：
-#   例题只改了一个人 + 一个分类 +1；
-#   本题三步都要做，而且第二步要先写出 SQL 再单独 SELECT 验证涨后的新工资。
 # 怎么验收（把结果填在横线上）：
 #   改李四的 rowcount = ______，李四现在的工资 = ______
 #   改 id=9999 的 rowcount = ______，程序打印了什么提示？______________
@@ -117,10 +95,6 @@ import sqlite3
 #   DELETE FROM employees WHERE id = ?、cur.rowcount、commit( )、
 #   SELECT COUNT(*)（剩余人数）、
 #   SELECT COUNT(DISTINCT department)（剩余部门数，DISTINCT 是去重）
-# 和例题的不同（注意变通）：
-#   例题只删了一笔并数剩余行数；
-#   本题删完还要用 COUNT(DISTINCT department) 数还剩几个部门
-#   （没用过的 DISTINCT，想想"去掉重复部门名"的意思）。
 # 怎么验收（把结果填在横线上）：
 #   第一次删除 rowcount = ______
 #   第二次删除 rowcount = ______
@@ -140,5 +114,4 @@ import sqlite3
 #   题4 李四 9500、销售部变成 6500/7000/7500、id=9999 有失败提示；
 #   题5 删完剩 5 人、部门数从 3 变成 2；
 #   所有 UPDATE/DELETE 都带了 WHERE，没有任何一句不带 WHERE 的改/删！
-# 都完成后，保存文件，对老师说「交付第29课」。
 # ============================================

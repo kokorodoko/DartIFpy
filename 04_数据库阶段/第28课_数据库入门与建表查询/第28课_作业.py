@@ -1,16 +1,6 @@
 # ============================================
 # 第 28 课 课后作业 · 数据库入门：建表与查询（Python）
 # 姓名：____________    日期：____________
-#
-# 做题规矩：
-# 1. 本文件没有任何现成代码，请你自己从头敲；
-# 2. 可以翻看《第28课_讲义》里的例题，看懂后自己变通；
-# 3. 这是纯 Python 程序：终端执行  python 第28课_作业.py
-#    结果直接打印在终端，把真实结果填进注释；
-# 4. 数据库文件 scores.db 会生成在作业文件同目录；
-#    想清空重来，删掉 scores.db 再运行；
-# 5. 问AI！
-# 6. 请填写姓名，日期。
 # ============================================
 
 import sqlite3
@@ -35,10 +25,6 @@ import sqlite3
 #   sqlite3.connect( )、conn.row_factory = sqlite3.Row、conn.cursor( )、
 #   CREATE TABLE IF NOT EXISTS、INSERT INTO ... VALUES (?, ?, ?)、
 #   executemany( ) 批量插入、conn.commit( )
-# 和例题的不同（注意变通）：
-#   例题的表是 bills（item/category/amount，金额是 REAL 小数）；
-#   本题的表是 scores（name/subject/score，分数是 INTEGER 整数），
-#   而且 subject 也要 NOT NULL（例题里 category 允许空）。
 # 怎么验收（把结果填在横线上）：
 #   运行后同目录有没有生成 scores.db？______
 #   运行后在终端打印"已插入 5 条成绩"：
@@ -54,9 +40,6 @@ import sqlite3
 # 本题要用到的语法：
 #   execute("SELECT id, name, subject, score FROM scores")、
 #   fetchall( )、for 循环、Row 按列名 r["name"] 取值、print
-# 和例题的不同（注意变通）：
-#   例题打印的是 item/category/amount；
-#   本题打印 name/subject/score，列名全不一样。
 # 怎么验收（把结果填在横线上）：
 #   一共打印出几行？______
 #   第一行打印的是：____________________（把整行抄下来）
@@ -72,9 +55,6 @@ import sqlite3
 # 本题要用到的语法：
 #   SELECT name, score FROM scores WHERE subject = ?、
 #   占位符元组 ("数学",)、execute 第二参数、fetchall( )
-# 和例题的不同（注意变通）：
-#   例题筛的是 category = '餐饮'；
-#   本题筛的是 subject = '数学'，选的列也不一样。
 # 怎么验收（把结果填在横线上）：
 #   打印出几行？______（数学一共有几个人？）
 #   三个人的分数分别是：______、______、______
@@ -92,10 +72,6 @@ import sqlite3
 # 本题要用到的语法：
 #   SELECT name, score FROM scores WHERE subject = ?
 #   ORDER BY score DESC LIMIT 3、占位符、fetchall( )
-# 和例题的不同（注意变通）：
-#   例题只对全表做 ORDER BY + LIMIT（不筛分类）；
-#   本题要把 WHERE、ORDER BY、LIMIT 三个条件**串在一起**用——
-#   这是 SQL 最常见的组合，注意顺序不能乱（WHERE 在 ORDER BY 前面）。
 # 怎么验收（把结果填在横线上）：
 #   第 1 名是谁、多少分？______________
 #   第 2 名是谁、多少分？______________
@@ -114,9 +90,6 @@ import sqlite3
 #   fetchone( )["n"]；
 #   SELECT MAX(score) AS top FROM scores WHERE subject = ?（MAX 是取最大值）、
 #   fetchone( )["top"]
-# 和例题的不同（注意变通）：
-#   例题用 COUNT 和 SUM；本题用 COUNT 和 MAX（例题没用过 MAX，
-#   想想"取最大值"的英文关键词），而且条件从 category 换成 score < 60、subject='数学'。
 # 怎么验收（把结果填在横线上）：
 #   不及格（<60）人数 = ______
 #   数学最高分 = ______
@@ -134,5 +107,4 @@ import sqlite3
 #   题4 数学前三名从高到低是 92、85、57；
 #   题5 不及格 2 人、数学最高 92；
 #   所有 SQL 里的数据都走了 ? 占位符，没有 f-string 拼接。
-# 都完成后，保存文件，对老师说「交付第28课」。
 # ============================================
